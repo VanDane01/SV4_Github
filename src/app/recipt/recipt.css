@@ -1,0 +1,53 @@
+*{
+  
+}
+
+/* barcode bottom */
+.barcode{
+  font-family: "Libre Barcode 39 Text", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 40px;
+}
+  /* Ruler */
+p{
+    border-bottom: 1px dotted rgb(0, 0, 0);
+}
+
+/* Text center */
+.t{
+    text-align: center;
+}
+
+/* Box Reciept */
+.box{
+    background: rgb(255, 255, 255);
+    padding: 30px;
+    width: 400px;
+    border: 1px solid #dac9c9;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+    margin: 0 auto;
+}
+
+/* Description */
+th,td {
+  text-align: left;
+  margin-right: 20px 10px 50px;
+}
+
+
+/* price */
+table {
+  width: 100%;
+  margin-top: 10px;
+  margin-bottom:1px;
+}
+
+/* Total cash change  bank card Approval Code */
+.last{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px dotted rgb(0, 0, 0);
+}

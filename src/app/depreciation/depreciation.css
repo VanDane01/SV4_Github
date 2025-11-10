@@ -1,0 +1,42 @@
+.loan-summary h2 {
+  margin: 0;
+  font-weight: normal;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th, td {
+  padding: 8px 12px;
+  border: 1px solid grey;
+  text-align: center;
+}
+
+thead {
+  background-color: blue;
+}
+
+tbody tr:nth-child(even) {
+  background-color: blue;
+}
+
+tfoot td {
+  font-weight: bold;
+  background-color: blue;
+}
+.show-btn {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+.show-btn:hover {
+  background-color: darkred;
+}

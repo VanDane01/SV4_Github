@@ -1,0 +1,60 @@
+<style>
+    .color{
+    background-color: rgb(221, 167, 220);
+}
+</style>
+<h4 class="text-uppercase text-center mt-4 mb-4 fw-bold">{{title}}</h4>
+<div class="container">
+    <div class="row">
+        <table class="table text-center border">
+            <thead >
+                <tr class="text-uppercase fw-bold">
+                    <th scope="col" class="border bg-danger text-white">Price</th>
+                    <th scope="col" class="border bg-danger text-white">Duration</th>
+                    <th scope="col" class="border bg-danger text-white">Interest (%)</th>
+                    <th scope="col" class="border ">Clck Here <i class="bi bi-lightbulb"></i></th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="font-size: 18px;">
+                    <td class="border">{{ price }}$</td>
+                    <td class="border">{{ duration }}M</td>
+                    <td class="border">{{ interest }}%</td>
+                    <td class="border"><button (click)="LoadData()" style="border-radius: 5px;background-color: red;padding-left: 5px;padding-right: 5px;color: white; border: none;">Show</button></td>
+                </tr>
+            </tbody>
+            <thead>
+                <tr class="text-blue">
+                    <th scope="col" class="border fw-bold">No</th>
+                    <th scope="col" class="border fw-bold">Principal</th>
+                    <th scope="col" class="border fw-bold">Interest</th>
+                    <th scope="col" class="border fw-bold">Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for( item of lsLoan; track $index ){
+                    @if(item.id%2!=0){
+                        <tr>
+                            <th scope="row" class="color">{{item.id}}</th>
+                            <td class="border color">{{item.prin.toFixed(2)}}</td>
+                            <td class="border color">{{item.inter.toFixed(2)}}</td>
+                            <td class="border color">{{(item.inter+item.prin).toFixed(2)}}</td>
+                        </tr>
+                    }
+                    @else {
+                        <tr>
+                            <th scope="row">{{item.id}}</th>
+                            <td class="border">{{item.prin.toFixed(2)}}</td>
+                            <td class="border">{{item.inter.toFixed(2)}}</td>
+                            <td class="border">{{(item.inter+item.prin).toFixed(2)}}</td>
+                        </tr>
+                    }
+                    
+                }
+            </tbody>
+        </table>
+    
+        <div class="text-end"><span class=" fw-bold ">Total Interest :</span><span class="fw-bold" style="margin-left: 40px;color: crimson;">{{total.toFixed(2)}}$</span></div> <br>
+        <div class="text-end"><span class=" fw-bold">Grand Total :</span ><span class="fw-bold" style="margin-left: 40px;color: crimson;">{{gtotal.toFixed(2)}}$</span></div>
+    </div>
+</div>

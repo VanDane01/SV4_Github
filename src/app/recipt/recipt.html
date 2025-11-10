@@ -1,0 +1,73 @@
+<div class="box">
+    <h3 class="t">VSMASH SPORT STORE</h3>
+    <p style="text-align: center;">Address: No.12 & 12A, Jalan Kuchai Maju 19, Dinasti Sentral, off Jalan Kuchai Lama, 58200 Kuala Lumpur. <b style="display: block;">Tel: +6012 379 9677</b></p>
+
+    <p class="t"><b>CASH RECEIPT</b></p>
+    <table>
+        <thead>
+            <tr>
+                <!-- Description -->
+                <th>Description</th>
+                <th>Qty</th>
+                <th>Price</th>
+                
+            </tr>
+            <tr>
+                 <!-- Qty price  -->
+                <td> @for (item of productList; track $index) {
+                        <p>{{item.item}}</p>
+                    } 
+                </td>
+
+                <td>
+                        @for (item of productList; track $index) {
+                        <p><span>{{item.qty}}</span></p>
+                    } 
+                    
+                    </td>
+                    <td>@for (item of productList; track $index) {
+                        <p><span>{{item.price}}</span></p>
+                    } </td>
+                     <!-- Qty price  -->
+            </tr>
+
+            
+        </thead>
+    </table>
+    
+        <!-- Total cash change  bank card Approval Code  -->
+    <div class="last">
+            <span>Total</span>
+            <span>{{total.toFixed(2)}}</span>
+        </div>
+
+        <div class="last">
+            <span>Cash</span>
+            <span>500</span>
+        </div>
+
+        <div class="last">
+            <span>Change</span>
+            <span>5</span>
+        </div>
+
+        <div class="last">
+            <span>Bank card</span>
+            <span>*** *** *** 234</span>
+        </div>
+
+        <div class="last">
+            <span>Approval Code</span>
+            <span>#123456</span>
+        </div>
+        <!-- Total cash change  bank card Approval Code  -->
+
+    <p class="t">Thank you for support us !</p>
+
+    <!-- barcode -->
+    <p class="t">
+            <span class="barcode">{{inc_number}}</span>
+        </p>
+
+</div>
+

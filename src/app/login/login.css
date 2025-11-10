@@ -1,0 +1,63 @@
+.box-login {
+  width: 320px;
+  height: 100vh;
+  /* background color: black;*/
+  background-image:url('/images/bg.jpg');
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  margin: auto;
+  color: whitesmoke;
+  padding: 50px 20px 20px 20px;
+  text-align: center;
+}
+.logo {
+  width: 40px;
+  height: 40px;
+  background-color: gainsboro;
+  color: darkcyan ;
+  border-radius: 50%;
+  border: 2px solid darkcyan;
+  font-weight: bold;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: auto;
+}
+.title {
+  color: yellow;
+  font-size: 18px;
+}
+.sub-title {
+  color: wheat;
+  font-size: 14px;
+}
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.dot {
+  width: 20px;
+  height: 20px;
+  background: black;
+  border: 1px solid white;
+  margin: 5px;
+  border-radius: 50%;
+}
+.num {
+  width: 60px;
+  height: 60px;
+  background-color: black;
+  border: 1px solid white;
+  border-radius: 50%;
+  margin: 10px;
+  opacity: 0.8;
+}
+.num:hover{
+  background-color: gray;
+}

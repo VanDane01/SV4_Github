@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libre+Barcode+39&family=Lobster&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.box {
+  width: 350px;
+  height: 85px;
+  border-left: 5px solid rgb(6, 126, 247);
+  padding: 5px 10px;
+  box-shadow: 0px 1px 7px rgb(188, 187, 187);
+  border-radius: 10px;
+  font-family: "Roboto";
+  font-weight: 500;
+  line-height: 1.1em;
+}
+span{
+  color: grey;
+  font-size: 12px;
+}
